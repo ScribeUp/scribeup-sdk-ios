@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		VbmOLiVwSQjuD5je4UJ6z2fmvBg=
+		WJksrtRnrdSWarZ6HaRV7kwOX/E=
 		</data>
 		<key>Headers/ScribeUpSDK.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		CALA4ZZKRk8F939BUVeicuaYnVQ=
+		ZO5qCd4qeIh2RqIJ50LVUxf1SNQ=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		JkQPxCcGRQAnOM9cvQsbmo5RSBs=
+		Jp4QWIJaEN8r0L5OfYwDlpnAS7k=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		dmzkI5p2fKG32wewlmLXuXSKYmI=
+		3z9iP6eVI4susMsruXctUA2JHb8=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		BuhCw5pa3I5iknhRTlwma93bDOs=
+		aU1mKBJAARSEL12eWaCg8b+KwZ4=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dmzkI5p2fKG32wewlmLXuXSKYmI=
+		3z9iP6eVI4susMsruXctUA2JHb8=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		R2IlnbAnf6n2hJbQj4ns9nj+hho=
+		2ocxkBXR8UfTF+bdrp8tdNxDxUg=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		JkQPxCcGRQAnOM9cvQsbmo5RSBs=
+		Jp4QWIJaEN8r0L5OfYwDlpnAS7k=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		soelgJnrsbTUpibEv+IDLbHRfao=
+		k0eZn1OX/8y76MJ1yLf02XTpZzM=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		IoZgD318Dry0QMxRdYq1WvdAYtg=
+		zDlheDWnlrAlx0W4VjiqDL4KnIw=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		soelgJnrsbTUpibEv+IDLbHRfao=
+		k0eZn1OX/8y76MJ1yLf02XTpZzM=
 		</data>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Hq4fzVXEkpqZuIyOX3uOSHgTuWA=
+		GJ90OiWi01F1kpGQXquXaRiBVYc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Db77YQNd3b1plDUQHtPdiNC2jfjVZ87gP4yHgx5fBOI=
+			iHwWFUPv1+BJ9PgJYty3MV65EN9UPrs02EActFbpaT0=
 			</data>
 		</dict>
 		<key>Headers/ScribeUpSDK.h</key>
@@ -89,70 +89,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZjFN+DjfxVB0s1BCUXUobIdMahopBSooLmYVD/ZG0lU=
+			UYl+o+VBs5zgE0LVHliQFKKYY9ycxxhUrf31VWt82Sk=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sIWj15VkbH4tH7QH12EF9vWuJDTRIb99/Y79+Ex4n7Y=
+			pwDbDsGgngqj24f4XJdQhO7PDM4NeUJCNqREJbvVKjc=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dJp3Gxd2hlamBNsIuC0llYyWtpSUyQksaTQOsty/FSo=
+			d6rHPHOliDkH0qgdDpOBvX47Q4W/HrOKwxXP51wRKik=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sIWj15VkbH4tH7QH12EF9vWuJDTRIb99/Y79+Ex4n7Y=
+			pwDbDsGgngqj24f4XJdQhO7PDM4NeUJCNqREJbvVKjc=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			109up8U/2ZBLAkPxY57Uud/Eq4pYXLCdqRrWbYdFTC4=
+			q+1bhvVeQwrOxNr+tYNi2weDmmFH3gqWK6E7/KTMnMI=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZjFN+DjfxVB0s1BCUXUobIdMahopBSooLmYVD/ZG0lU=
+			UYl+o+VBs5zgE0LVHliQFKKYY9ycxxhUrf31VWt82Sk=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FS9VfYyoSQvtW+T7UZibxZvkjqY01LMSqc5CtabGzGM=
+			zMC86ou5ahwY6E6jZU4s03gkQn7gGXl5Vi2NXKNspkk=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K2DwFFPzHTSjuUpucwPk8IjkF/Dc5pDNWbGa5zj7N4E=
+			87ccoPU3LJVTKCaqUW7EH/2S0UwdX0hpoMnmmMtwaa8=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FS9VfYyoSQvtW+T7UZibxZvkjqY01LMSqc5CtabGzGM=
+			zMC86ou5ahwY6E6jZU4s03gkQn7gGXl5Vi2NXKNspkk=
 			</data>
 		</dict>
 		<key>Modules/ScribeUpSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			W99HY8xB2lJdVJfjPNy3M+PaTClJ1HYv+I3WB1Guyj4=
+			fWx8k547D7aqj13gG+LThAOGVwAPqsAoolovKkcBFCg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
