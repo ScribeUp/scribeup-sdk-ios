@@ -7,7 +7,7 @@ The ScribeUp iOS SDK is available via [Swift Package Manager](https://swift.org/
 
 Latest Version
 ```
-0.10.1
+0.10.2
 ```
 
 #### Swift Package Manager
